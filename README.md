@@ -31,6 +31,8 @@ validated with the same limits as a hash file, and session resume requires
 identical input bytes. See [Windows, Linux and synthetic pipe examples](docs/pipeline.md)
 for inspection, reports, checkpoint/resume and backend requirements.
 
+For an authorized release, push a new `vX.Y.Z` tag. GitHub Actions runs CI and publishes the release.
+
 ## Earlier releases
 
 Version 0.16 tunes OpenCL on AMD gfx1200: repeated complete synthetic jobs
