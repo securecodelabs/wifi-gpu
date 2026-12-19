@@ -94,7 +94,7 @@ in this table is over the previous tuned Vulkan version, not public v0.14.1.
 ## Prior HIP measurements
 
 On one Radeon RX 9060 XT (`gfx1200`) using ROCm 7.2, full synthetic recovery
-measured approximately 656â€“657 kH/s at stock settings. A separate set of 12 longer
+measured approximately 656–657 kH/s at stock settings. A separate set of 12 longer
 runs (three paired repetitions for each workload) compared the stock memory policy
 with fixed stock memory DPM level 1 (456 MHz), at the same 175 W power cap:
 
