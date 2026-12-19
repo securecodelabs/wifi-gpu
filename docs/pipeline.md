@@ -74,7 +74,7 @@ If the sibling checkout does not exist, clone the public converter using this
 directory name, or adjust the fixture path below to your existing checkout:
 
 ```sh
-git clone https://github.com/securecodelabs/wifi-cap2hashcat-public.git ../wifi-cap2hashcat
+git clone https://github.com/securecodelabs/wifi-cap2hashcat.git ../wifi-cap2hashcat
 ```
 
 Windows PowerShell:

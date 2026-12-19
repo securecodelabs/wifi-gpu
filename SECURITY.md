@@ -6,7 +6,7 @@ validate behavior on synthetic data before processing sensitive inputs.
 
 ## Report a vulnerability privately
 
-Use [GitHub private vulnerability reporting](https://github.com/securecodelabs/wifi-gpu-public/security/advisories/new).
+Use [GitHub private vulnerability reporting](https://github.com/securecodelabs/wifi-gpu/security/advisories/new).
 Include the affected version/commit, platform/backend, impact, and a minimal
 synthetic reproduction. Do not post exploit details, captures, credentials, or
 recovered passwords in public issues. If the private report form is unavailable,
